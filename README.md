@@ -8,12 +8,11 @@ Member A Work:
 - Event Tagging
 - Data Alignment
 
-- (news.csv
-  ↓
+- (news.csv ->
   read_news.py (checks the data)
-  ↓
+  ->
   news_sentiment.py (uses FinBERT)
-  ↓
+  ->
   Positive / Negative / Neutral
-  ↓
+  ->
   Daily sentiment scores)
