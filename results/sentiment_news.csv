@@ -1,0 +1,6 @@
+Date,Headline,Trading_Date,Sentiment,Score,Final_Score
+2024-01-01,TCS announces record profits.,2024-01-01,positive,0.8940325379371643,0.8940325379371643
+2024-01-02,Infosys reports quarterly losses.,2024-01-02,negative,0.9698333144187927,-0.9698333144187927
+2024-01-03,RBI announces policy review.,2024-01-03,neutral,0.7696512341499329,0.0
+2024-01-04,Reliance posts strong earnings.,2024-01-04,positive,0.9558002948760986,0.9558002948760986
+2024-01-05,NIFTY closes at record highs.,2024-01-05,neutral,0.42363637685775757,0.0

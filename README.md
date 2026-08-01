@@ -1,18 +1,24 @@
 # Team 2 - Alternative Data Fusion Project
 
-Member A Work:
+# Phase 1 – News Sentiment Pipeline
 
-- News Collection
-- FinBERT Sentiment Analysis
-- Daily Sentiment Index Creation
-- Event Tagging
-- Data Alignment
+## Objective
 
-- (news.csv ->
-  read_news.py (checks the data)
-  ->
-  news_sentiment.py (uses FinBERT)
-  ->
-  Positive / Negative / Neutral
-  ->
-  Daily sentiment scores)
+Generate a daily sentiment feature from financial news to augment the existing DCWRNN model.
+
+## Steps Completed
+
+- Cleaned financial news headlines.
+- Aligned news to trading dates using carry-forward.
+- Applied FinBERT sentiment analysis.
+- Converted sentiment into numerical scores.
+- Aggregated scores into a daily sentiment index.
+- Tagged important market events (RBI Policy, Union Budget, Earnings).
+
+## Outputs
+
+- clean_news.csv
+- aligned_news.csv
+- sentiment_news.csv
+- daily_sentiment.csv
+- sentiment_with_events.csv

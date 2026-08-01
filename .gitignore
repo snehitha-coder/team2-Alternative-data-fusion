@@ -1,3 +1,5 @@
 venv/
+best_dcwrnn_weights.weights.h5
+*.npy
 __pycache__/
-.ipynb_checkpoints/
+*.pyc
