@@ -71,4 +71,5 @@ df.to_csv(
 # -------------------------------------
 
 print("\nSentiment analysis completed successfully!\n")
-print(df.head())
+print("Total rows processed:", len(df))
+print(df)

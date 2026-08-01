@@ -40,4 +40,5 @@ daily_sentiment.to_csv(
 # ----------------------------------
 
 print("\nDaily sentiment scores created successfully!\n")
-print(daily_sentiment.head())
+print("Total rows:", len(daily_sentiment))
+print(daily_sentiment)
