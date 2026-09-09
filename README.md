@@ -94,4 +94,4 @@ Evaluate the impact of news sentiment and microstructure features on the DCWRNN 
 C′ achieved the highest directional accuracy, while D′ achieved the highest strategy return and Sharpe ratio.
 
 Phase 4 will evaluate marginal feature contributions using SHAP.
-![alt text](<WhatsApp Image 2026-09-09 at 10.58.36 PM.jpeg>)
+![alt text](<flowchart_phase _3.jpeg>)
