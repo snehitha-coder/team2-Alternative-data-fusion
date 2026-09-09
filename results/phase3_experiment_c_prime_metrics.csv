@@ -1,0 +1,2 @@
+Experiment,Feature_Set,Num_Features,Technical_Features,Microstructure_Features,Test_Samples,Test_Start,Test_End,MAE,MSE,RMSE,R2,Directional_Accuracy_pct,Market_Return_pct,Strategy_Return_pct,Sharpe_Ratio
+C_prime,Baseline + Microstructure (matched test dates),11,"Filtered_Close, EMA_9, EMA_21, ATR_14, RSI_14","intraday_range_pct, overnight_gap_pct, daily_return, volume_shock, parkinson_vol, range_expansion",171,2024-01-08,2024-12-11,2046.5142822265625,5365967.0,2316.4556978280416,-1.8537912368774414,57.647058823529406,14.162707,3.3731341,0.4883965732947494

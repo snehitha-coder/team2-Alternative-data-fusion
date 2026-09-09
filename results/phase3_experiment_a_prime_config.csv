@@ -1,0 +1,14 @@
+Parameter,Value
+Experiment,A_prime
+Features,"Filtered_Close, EMA_9, EMA_21, ATR_14, RSI_14"
+Target,Filtered_Close
+Sequence_Length,5
+Units,32
+Update_Intervals,"[1, 3, 5]"
+Learning_Rate,0.0005
+Epochs,100
+Batch_Size,32
+Training_Year,2023
+Validation_Year,2023
+Test_Year,2024
+Seed,45
