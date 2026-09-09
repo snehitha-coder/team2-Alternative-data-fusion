@@ -62,3 +62,36 @@ ablation experiments.
 - `results/feature_correlation_matrix.csv`
 - `results/feature_vs_ohlcv_correlation.csv`
 - `results/feature_correlation_heatmap.png`
+
+# Phase 3 — Experimental Comparison
+
+## Objective
+
+Evaluate the impact of news sentiment and microstructure features on the DCWRNN model.
+
+## Experiments
+
+| Experiment | Features                          |
+| ---------- | --------------------------------- |
+| A′         | Technical                         |
+| B          | Technical + News                  |
+| C′         | Technical + Microstructure        |
+| D′         | Technical + News + Microstructure |
+
+## Key Results
+
+| Experiment |     MAE |    R² | Directional Accuracy | Strategy Return |   Sharpe |
+| ---------- | ------: | ----: | -------------------: | --------------: | -------: |
+| A′         | 2047.90 | -2.02 |               45.03% |          -4.26% |    -0.30 |
+| B          | 1713.40 | -1.21 |               45.88% |          -2.54% |    -0.28 |
+| C′         | 2046.51 | -1.85 |           **57.65%** |           3.37% |     0.49 |
+| D′         | 2346.09 | -2.62 |               51.76% |       **5.52%** | **0.76** |
+
+**Final test period:** 2024-01-08 to 2024-12-11 (171 samples).
+
+## Key Finding
+
+C′ achieved the highest directional accuracy, while D′ achieved the highest strategy return and Sharpe ratio.
+
+Phase 4 will evaluate marginal feature contributions using SHAP.
+![alt text](<WhatsApp Image 2026-09-09 at 10.58.36 PM.jpeg>)
